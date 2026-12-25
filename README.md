@@ -1,3 +1,4 @@
 # gitflowtest
 ## testar GitFlow
-- alteração feita direto no github.com 2
+- Alteração feita direto no github.com 2
+- Bug resolvido!
